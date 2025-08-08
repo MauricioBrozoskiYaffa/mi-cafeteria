@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+
+.footer-custom {
+  background-color: #d5cbc0; 
+  color: #5b3924;
+  font-family: 'Marcellus', serif;
+}
+
+.footer-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #3f2c1d;
+}
+
+.footer-subtitle {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #6a4e3a;
+}
+
+.footer-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4e342e;
+}
+
+.footer-link {
+  color: #5b3924;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #8b5e3c;
+  text-decoration: underline;
+}
+
+.footer-small {
+  font-size: 0.8rem;
+  color: #6a4e3a;
+}

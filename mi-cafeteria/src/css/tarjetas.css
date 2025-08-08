@@ -1,0 +1,30 @@
+.card {
+  background-color: #f4e9dc; 
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(91, 57, 36, 0.1); 
+  font-family: 'Marcellus', serif;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  color: #5b3924;
+}
+
+.card-text {
+  color: #6a4e3a;
+}
+
+.btn-outline-primary {
+  border-color: #5b3924;
+  color: #5b3924;
+}
+
+.btn-outline-primary:hover {
+  background-color: #5b3924;
+  color: #fff3e9;
+}
